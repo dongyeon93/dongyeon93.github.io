@@ -2,6 +2,26 @@
  * Styles for the base elements of the theme.
  ******************************************************************************/
 
+// Profile social icons (below profile picture)
+
+.profile-social {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 1.8rem;
+  display: flex;
+  justify-content: center;
+
+  a {
+    flex: 1;
+    text-align: center;
+    color: var(--global-text-color-light);
+
+    &:hover {
+      color: var(--global-theme-color);
+    }
+  }
+}
+
 // Typography
 
 p,
